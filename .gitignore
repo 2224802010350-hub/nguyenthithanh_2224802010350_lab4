@@ -1,0 +1,8 @@
+build/
+.dart_tool/
+.gradle/
+local.properties
+android/.gradle/
+android/local.properties
+ios/Pods/
+*.log
